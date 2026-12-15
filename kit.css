@@ -1,0 +1,77 @@
+.bonusRow,.question{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.bonusRow .packBanner{margin:0}
+.quizBanner{border-radius:18px;padding:20px 24px;display:flex;align-items:center;gap:18px;background:linear-gradient(115deg,#263827,#171e20 70%);border:1px solid #415635}
+.quizBanner b{font-size:20px}.quizBanner small,.quizResult small{display:block;margin-top:5px;font-weight:400}
+.quizBanner button{margin-left:auto;white-space:nowrap}
+.quizMark{font:italic 900 52px Arial;color:var(--lime);transform:rotate(-12deg)}
+.kitVisual{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;width:100%;height:160px;overflow:hidden;background:radial-gradient(ellipse at bottom,color-mix(in srgb,var(--cloth) 62%,transparent),transparent 74%)}
+.kitVisual .kitYear{position:absolute;inset:auto;text-align:center;font:italic 1000 96px Arial;opacity:.07;z-index:-1;color:white}
+.kitShirt{display:block;width:100%;height:93%;filter:drop-shadow(0 7px 9px #0005)}
+.kitFace{visibility:hidden}
+.withFace .kitFace{visibility:visible}
+.kitVisual.withFace{justify-content:flex-start}
+.kitVisual.withFace svg{width:51%;height:77%}
+.kitVisual .kitFace,.locker .kitVisual .kitFace{position:absolute;object-fit:contain;object-position:bottom center;right:-6%;left:auto;bottom:0;width:68%;height:95%;transform:none}
+.kitMini{position:relative;background:var(--cloth);border:1px solid var(--trim);overflow:hidden;color:white;text-align:center}
+.kitMini b{font:bold 17px Arial;color:white}
+.kitMini.withFace b{visibility:hidden}
+.kitMini img.kitFace{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.kitLabel{color:var(--lime)}.kitEmpty{padding:14px;color:#999}
+.draftVisual{height:110px}.bioVisual{height:100%;flex:1}
+.locker .packVisual{height:100%;padding-top:30px}.locker>b,.locker>span{z-index:2}
+.quizTop,.quizFooter,.quizResult{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.quizTop{padding:14px 3px 0}.quizFooter{margin-top:16px}
+.quizTop strong,.hit{color:var(--lime)}.quizTop div{display:flex;gap:7px}
+.quizTop i{background:#33383d;border-radius:3px;height:6px;width:clamp(14px,6vw,70px)}
+.quizTop .here{background:white}.quizTop .hit{background:var(--lime)}.quizTop .miss{background:#ff806f}
+.question{grid-template-columns:2fr 3fr}
+.kitStage{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;align-items:center;gap:10px;padding:32px 10px;border-radius:18px;border:1px solid #394047;background:radial-gradient(ellipse at 50% 28%,#384752,#151b21 73%)}
+.kitStage:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(120deg,transparent 0 16px,#fff04a05 16px 17px)}
+.kitStage:after{content:"";position:absolute;bottom:11%;width:72%;height:9%;border:1px solid #fff2;border-radius:100%;z-index:-1;background:radial-gradient(ellipse,#0008,transparent 64%)}
+.kitStage>.kitShirt,.kitStage .answered{height:clamp(220px,36vh,330px);background:none}
+.kitStage>b{font-size:18px}
+.quizPanel h2{margin:0}.quizPanel p{line-height:1.6;color:#b4bfc5;margin:12px 0 18px}
+.quizPicks{display:grid;gap:9px}
+.quizPicks button{display:flex;align-items:center;gap:14px;padding:11px 15px;text-align:left;font-size:16px}
+.quizPicks i{font:italic bold 17px Arial;color:#a4abb2}
+.quizPicks .rightPick{opacity:1;color:var(--lime);border-color:var(--lime);background:#263825}
+.quizPicks .wrongPick{opacity:1;color:#ffafa0;border-color:#b15d50;background:#3d2522}
+.quizPanel .actions{margin-top:18px;min-height:42px;align-items:center}
+.quizHint{color:var(--lime)}
+.quizTotals{max-width:720px;margin:0 auto}
+.quizResult{border-top:1px solid #ffffff17;padding:8px 0}
+.quizResult .link{margin-right:auto;text-align:left}
+.quizFooter .link{white-space:nowrap}
+@media(max-width:1120px){
+ .bonusRow .foilFan,.quizMark{display:none}nav .tabs button{padding-inline:8px}nav{gap:8px}
+}
+@media(max-width:950px){
+ .bonusRow{grid-template-columns:1fr}.quizMark{display:block}
+ nav .tabs button{padding-inline:4px}
+}
+@media(max-width:820px){
+ .locker .packVisual{padding-top:48px}.locker .kitVisual .kitFace,.bioVisual .kitFace,.kitVisual .kitYear{display:none}
+ .locker .kitVisual.withFace svg,.bioVisual.withFace svg{width:100%;height:96%}
+ .question{grid-template-columns:1fr;gap:12px;margin-top:12px}
+ .kitStage{padding:15px;display:grid;grid-template-columns:44% 1fr;grid-template-rows:1fr 1fr;gap:4px 12px}
+ .kitStage .tag{grid-column:2;align-self:end;letter-spacing:0;font-size:13px}
+ .kitStage>b{grid-column:2;align-self:start;font-size:15px}
+ .kitStage>.kitShirt,.kitStage .answered{grid-column:1;grid-row:1/3;height:135px}
+ .kitStage:after{width:44%;bottom:5%}
+ .quizPanel{padding:17px}.quizPanel h2{font-size:20px}.quizPanel p{font-size:13px;margin:7px 0 12px}
+ .quizPicks button{font-size:15px;padding:9px 12px}.quizPicks{gap:6px}
+ .quizPanel .actions,.quizFooter{margin-top:10px}.quizTop{padding-top:0;font-size:14px}
+}
+@media(max-width:620px){
+ nav .tabs{overflow-x:auto;gap:0;justify-content:space-between}
+ nav .tabs button{white-space:nowrap;font-size:clamp(10px,2.95vw,13px);padding-inline:2px}
+ .quizMark{display:none}.quizBanner{padding:16px;gap:8px}.quizBanner .primary{padding-inline:10px}.quizBanner b{font-size:18px}
+ .kitStage{padding:8px}.kitStage>.kitShirt,.kitStage .answered{height:126px}
+ .quizFooter small{font-size:12px}
+}
+
+.shortTab{display:none}
+@media(max-width:500px){
+ nav .tabs button{font-size:13px;padding-inline:3px}
+ .shortTab{display:inline}.fullTab{display:none}
+}

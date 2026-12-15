@@ -1,0 +1,86 @@
+.trialLinks{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.hero .trialLinks button{margin:0;padding:10px 12px;font-size:13px;line-height:1.35}
+.hero .deskDemo,.haggle{color:#ffca96;background:#37281f;border-color:#a66b3b}
+.hero .deskDemo:hover,.haggle:hover{background:#50311e}
+.signing{background:linear-gradient(125deg,#23301f,#181d1d 36%,#181b1e);border-color:#445a35;margin-bottom:16px}
+.signing h2,.practiceDesk .war h2{margin:7px 0}
+.signing>p{margin:5px 0 16px;font-size:14px}
+.bidCash{display:grid;gap:4px;text-align:right}
+.bidCash b{color:var(--lime);font-size:22px}
+.agentGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:14px}
+.agentGrid article{border:1px solid #ffffff22;border-radius:13px;overflow:hidden;background:#222729}
+.agentArt{position:relative;background:linear-gradient(135deg,#252d32,#101214)}
+.agentArt .kitVisual{height:127px;padding-top:12px}
+.agentArt .kitVisual .kitYear{font-size:69px}
+.agentArt>b,.agentArt>span{position:absolute;top:10px;left:12px;font:bold italic 17px Arial;color:#e6e8ea}
+.agentArt>span{right:12px;text-align:right;font:bold 12px Arial;left:auto}
+.agentInfo{padding:12px 15px 15px}
+.agentInfo>.link,.demoTeam .link{display:block;text-align:left;color:#f1f4f1;font-size:16px;padding:2px 0 4px}
+.agentStats{display:flex;align-items:center;justify-content:space-between;gap:4px;margin:12px 0;padding:10px 0;border-block:1px solid #ffffff13}
+.agentStats b{font-size:14px;white-space:nowrap}
+.agentStats small{font-size:11px}
+.agentInfo strong{font-size:15px}
+.agentInfo .bidOpen{width:100%;margin-top:12px;background:#33452a;border-color:#587041;color:var(--lime);padding:9px}
+.agentInfo .bidOpen:hover,.agentInfo .bidOpen:focus-visible{background:var(--lime);color:#152015}
+.tradeBtns{display:grid;gap:6px}
+.tradeBtns .haggle{padding:7px}
+.dealNote{margin:12px 0 16px;padding:16px 18px;font-size:14px;border-left:3px solid var(--lime);border-radius:0 10px 10px 0;background:#263228;line-height:1.75}
+.dealNote small{display:block;color:#c4cfc4}.dealNote strong{color:var(--lime)}
+.signing .dealNote:last-child{margin-bottom:0}
+.priceBox{display:block;margin:16px 0;padding:12px 15px;background:#101313;border-radius:10px}
+.priceBox input{width:100%;margin:10px 0;padding:0;accent-color:var(--lime);cursor:pointer}
+.priceBox b{font-size:21px;color:var(--lime)}
+.bidTeams{margin:12px 0;padding:10px 14px;border:1px solid #ffffff24;border-radius:9px;font-size:14px;line-height:1.8}
+#bidTarget select{display:block;width:100%;margin-top:6px;background:#24292c;color:#fff;padding:8px;border-radius:8px}
+#bidTarget h3{margin:10px 0 3px}
+#bidTarget p{font-size:13px;line-height:1.55}
+#quotePreview .tradePreview{margin:9px 0;padding:9px 12px}
+#quotePreview .stat{padding:3px 0;font-size:13px}
+#quotePreview p{margin:4px 0}
+#bidTarget .submitBid,.sendCounter{width:100%}
+.drillActions{margin:12px 0 16px;gap:10px;flex-wrap:wrap}
+.drillActions button{padding:8px 15px}
+.practiceDesk .war{margin-top:10px}
+.demoTeam .stat{display:grid;grid-template-columns:1fr 2fr 2fr;gap:10px}
+@media(max-width:1020px){
+ .agentGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+ .hero .trialLinks button{font-size:12px;padding:9px}
+ .signing,.demoTeam{padding:14px}
+ .signing>p,.signing small,.practiceDesk .war small{font-size:12px}
+ .signing .tag{font-size:11px;letter-spacing:1px}
+ .signing h2{font-size:21px}
+ .bidCash b{font-size:16px}
+ .agentGrid{gap:8px}
+ .agentInfo{padding:9px}
+ .agentInfo>.link,.demoTeam .link{font-size:13px}
+ .agentInfo>.link{min-height:38px}
+ .agentInfo>small{font-size:11px}
+ .agentArt .kitVisual{height:98px;padding-top:18px}
+ .agentArt>b,.agentArt>span{font-size:11px;top:6px}
+ .agentStats{margin:7px 0;padding:8px 0}
+ .agentStats b,.agentInfo strong{font-size:12px}
+ .agentStats small,.agentInfo .split small{font-size:10px}
+ .agentInfo .bidOpen{font-size:12px;margin-top:8px;padding:8px 3px}
+ .agentInfo .split{gap:2px;flex-wrap:wrap}
+ .tradeBtns .haggle{font-size:12px}
+ .drillActions button{font-size:12px}
+ .demoTeam .stat small{font-size:10px}
+ .demoTeam .stat{grid-template-columns:45px 1fr 1fr}
+}
+@media(max-width:365px){
+ .agentStats b{display:grid;font-size:12px;text-align:center}
+ .agentInfo{padding:7px}
+}
+
+.tradeBtns small{text-align:center}
+.signing .toShop{color:#ffd097;padding:3px 8px;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+#shop{scroll-margin-top:16px}
+@media(min-width:621px){
+ dialog:has(#bidTarget){width:min(590px,94%);padding:20px 24px}
+ #bidTarget .priceBox{margin:10px 0}
+ #bidTarget .bidTeams{margin:9px 0;padding:6px 12px}
+ #bidTarget .bidTeams .split{line-height:1.6}
+ #bidTarget p{margin:9px 0}
+}

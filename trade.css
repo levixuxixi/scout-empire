@@ -1,0 +1,163 @@
+/* v0.24 交易中心 */
+.foHero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) auto;gap:18px;align-items:center;padding:24px 26px;margin-bottom:16px;border:1px solid #3c3f42;border-radius:18px;background:radial-gradient(ellipse at 88% -20%,#33402a,transparent 64%),linear-gradient(110deg,#20252a,#191c1f)}
+.foHero h2{font-size:clamp(25px,3vw,38px);margin:8px 0 4px;letter-spacing:-1px}
+.foHero small{display:block;line-height:1.7}
+.foHeroStats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.foHeroStats>div{background:#141719;border:1px solid #303438;border-radius:10px;padding:10px 12px;min-width:0}
+.foHeroStats small{font-size:11px;color:#a9b0b6}
+.foHeroStats b{display:block;font:700 17px Arial;color:var(--lime);white-space:nowrap}
+.foHeroActions{display:grid;gap:8px;min-width:118px}
+.foHeroActions button{padding:9px 12px;font-size:14px}
+.foNotice{margin:-4px 0 16px;padding:11px 14px;border-radius:9px;background:#3b2a1e;color:#ffc08b;font-size:13px}
+.foTabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.foTabs button{padding:9px 15px;font-size:14px;color:#c6ccd1;background:#1b1e21}
+.foTabs button.selected{background:var(--lime);color:#131611;border-color:transparent;font-weight:800}
+.foBody{min-width:0}
+.foTradeGrid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:16px;align-items:start}
+.foTeams{background:#191c1f;border:1px solid var(--line);border-radius:16px;padding:13px;position:sticky;top:12px;max-height:calc(100dvh - 40px);overflow:auto;scrollbar-width:thin}
+.foTeams h3{font-size:16px;margin:0 0 10px}
+.foTeam{display:grid;grid-template-columns:25px minmax(0,1fr);grid-template-areas:"rank name" "need need";gap:3px 7px;width:100%;text-align:left;padding:9px 8px;margin:0 0 6px;background:#141719;border-color:#2c3034;border-radius:9px}
+.foTeam.selected{border-color:var(--lime);background:#222b1c}
+.foRank{grid-area:rank;font:italic 800 16px Arial;color:#8f979e;align-self:center}
+.foTeam.selected .foRank{color:var(--lime)}
+.foTeamName{grid-area:name;min-width:0}
+.foTeamName b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foTeamName small{display:block;font-size:10px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foBar{display:block;height:4px;background:#30353a;border-radius:4px;margin-top:5px;overflow:hidden}
+.foBar i{display:block;height:100%;background:var(--lime)}
+.foNeed{grid-area:need;font-size:10px;color:#aeb6bd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foTradeMain{min-width:0;display:grid;gap:14px}
+.foRival,.foMine,.foBuilder{padding:18px 20px}
+.foRival h3{margin:5px 0 2px;font-size:22px}
+.foNeedBox{text-align:right;max-width:44%}
+.foNeedBox b{display:block;font-size:13px;color:#ffcf9b;line-height:1.5}
+.foMeter{height:6px;border-radius:5px;background:#30353a;margin:13px 0 6px;overflow:hidden}
+.foMeter span{display:block;height:100%;background:linear-gradient(90deg,#ff9765,var(--lime))}
+.foHint{font-size:12px;line-height:1.7;color:#aab2b9;margin:0 0 10px}
+.foPosGroup{border-top:1px solid #2c3034;padding:10px 0 2px;margin-top:8px}
+.foPosGroup>.split b{font-size:14px}
+.foPlayer{display:flex;align-items:center;gap:9px;width:100%;text-align:left;padding:8px 9px;margin:5px 0;background:#141719;border-color:#2b2f33;border-radius:9px;min-height:52px}
+.foPlayer.selected{border-color:var(--lime);background:#222b1c}
+.foPos{display:inline-grid;place-items:center;flex:none;width:33px;height:33px;border-radius:8px;background:#30363b;color:#dfe4e6;font:800 11px Arial;letter-spacing:.5px}
+.foPos.PG{background:#3d2a4e;color:#e6c8ff}.foPos.SG{background:#243d4e;color:#bfe7ff}.foPos.SF{background:#2b432c;color:#c8f7c3}.foPos.PF{background:#493a24;color:#ffe0ad}.foPos.C{background:#4a2b2d;color:#ffc9c4}
+.foPName{min-width:0;flex:1}
+.foPName b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foPName small{display:block;font-size:10.5px;line-height:1.5;color:#9fa8af;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foVal{text-align:right;flex:none;min-width:42px}
+.foVal b{display:block;font:700 16px Arial;color:#f1f4e9}
+.foVal small{font-size:9px;color:#8e979e}
+.foSys{font-size:11px;color:#7f878e;padding:5px 9px;border:1px dashed #33383c;border-radius:7px;margin:4px 0}
+.foMyGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:8px 0 12px}
+.foMyPos{background:#141719;border:1px solid #2b2f33;border-radius:9px;padding:7px}
+.foMyPos>small{display:block;font:800 10px Arial;color:#8e979e;margin-bottom:3px}
+.foMyRow{display:flex;align-items:center;gap:2px;margin:3px 0;min-width:0}
+.foMyRow.selected{outline:1px solid var(--lime);border-radius:8px;background:#222b1c}
+.foPick{display:flex;align-items:center;gap:5px;flex:1;min-width:0;text-align:left;padding:4px;background:transparent;border:0;border-radius:7px}
+.foPick .foPos{width:25px;height:25px;font-size:9px;border-radius:6px}
+.foPick span:last-child{min-width:0}
+.foPick b{display:block;font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foPick small{display:block;font-size:8.5px;line-height:1.4;color:#929ba2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.foMyRow>.link{font-size:9px;padding:2px;flex:none;color:#8fb7d8}
+.foExtras{border-top:1px solid #2c3034;padding-top:8px;margin-bottom:8px}
+.foExtraRow{display:flex;align-items:center;gap:5px;margin:4px 0}
+.foExtraRow .foMyRow{flex:1;min-width:0}
+.foExtraRow>.link{font-size:11px;flex:none;color:#ffb17c}
+.foBuilder{margin-top:0}
+.foOfferLines{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.foOfferLines>div{background:#141719;border-radius:8px;padding:8px 10px;min-width:0}
+.foOfferLines small{display:block;font-size:10px;color:#8e979e}
+.foOfferLines b{display:block;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+.foCashMode{display:flex;gap:5px;margin:8px 0}
+.foCashMode button{flex:1;font-size:12px;padding:7px}
+.foCashMode button.selected{background:#2b3822;color:var(--lime);border-color:#6f9242}
+.foRange{display:block;margin:9px 0}
+.foRange>span{font-size:12px;margin-bottom:3px}
+.foRange>span b{color:var(--lime);font:700 13px Arial}
+.foRange input[type=range]{width:100%;padding:0;accent-color:var(--lime);cursor:pointer}
+.foRange>small{display:block;font-size:10px;line-height:1.5;color:#90999f}
+.foPlan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0}
+.foPlan>div{background:#111416;border:1px solid #2a2e32;border-radius:8px;padding:7px 9px;min-width:0}
+.foPlan small{display:block;font-size:9.5px;color:#8f979e}
+.foPlan b{display:block;font-size:11.5px;line-height:1.5;overflow-wrap:anywhere}
+.foMsg{border-radius:10px;padding:12px 14px;margin-top:12px;border:1px solid #3a4045;background:#15181a}
+.foMsg>b{display:block;font-size:14px;margin-bottom:4px}
+.foMsg p{font-size:12.5px;line-height:1.7;margin:0}
+.foMsg.accept{border-color:#6f9242;background:#20291a}
+.foMsg.accept>b{color:var(--lime)}
+.foMsg.counter{border-color:#a4783f;background:#2a2318}
+.foMsg.counter>b{color:#ffc07f}
+.foMsg.reject{border-color:#7d3e31;background:#2a1c19}
+.foMsg.reject>b{color:#ff9a7a}
+.foCounter{font-size:12.5px;line-height:1.7;color:#ffe0bd;margin:8px 0}
+.foBudget{text-align:right}
+.foBudget small{display:block;font-size:11px}
+.foBudget b{font:700 19px Arial;color:var(--lime)}
+.foFaGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.foFaCard{background:#141719;border:1px solid #2d3236;border-radius:12px;padding:13px;min-width:0}
+.foFaCard h3{font-size:17px;margin:7px 0 2px;overflow-wrap:anywhere}
+.foFaCard>small{display:block;font-size:11px;line-height:1.6;min-height:32px}
+.foFaStats{display:flex;gap:7px;flex-wrap:wrap;margin:8px 0;font-size:10.5px;color:#aeb7bd}
+.foFaStats span{background:#22272b;border-radius:6px;padding:3px 6px}
+.foFaBtns{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px}
+.foFaBtns button{font-size:11px;padding:6px 7px;flex:1;min-width:64px}
+.foInbox{border-top:1px solid #2e3236;padding:13px 0}
+.foInbox h3{font-size:16px;margin:4px 0}
+.foInboxBtns{display:flex;gap:5px;flex-wrap:wrap}
+.foInboxBtns button{font-size:12px;padding:7px 10px}
+.foInboxLine{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:11px;color:#aab3ba}
+.foInboxLine span{background:#141719;border-radius:6px;padding:4px 7px}
+.foLog{display:flex;justify-content:space-between;gap:8px;border-top:1px solid #2c3034;padding:10px 0;font-size:12.5px}
+.foLog b{display:block;font-size:13px;margin-bottom:2px}
+.foLog small{display:block;line-height:1.6;color:#a7b0b7}
+.foLog>small{flex:none;font-size:10px}
+.foPips{display:inline-flex;gap:2px;vertical-align:middle}
+.foPips i{width:4px;height:8px;background:#3a4045;border-radius:1px}
+.foPips i.on{background:var(--lime)}
+.stack>button{width:100%;text-align:left}
+@media(max-width:1050px){
+ .foTradeGrid{grid-template-columns:250px minmax(0,1fr)}
+ .foMyGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .foFaGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:900px){
+ .foHero{grid-template-columns:1fr auto;gap:12px}
+ .foHeroStats{grid-column:1/-1;grid-row:2;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .foHeroActions{grid-column:2;grid-row:1}
+ .foTradeGrid{grid-template-columns:1fr}
+ .foTeams{position:static;max-height:none;display:block;overflow-x:auto;overflow-y:hidden;white-space:nowrap;padding:10px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+ .foTeams>.split{white-space:normal}
+ .foTeam{display:inline-grid;width:200px;white-space:normal;vertical-align:top;margin:0 7px 0 0;scroll-snap-align:start}
+}
+@media(max-width:650px){
+ .foHero{grid-template-columns:1fr;padding:17px}
+ .foHeroStats{grid-column:auto;grid-row:auto;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .foHeroActions{grid-column:auto;grid-row:auto;grid-template-columns:1fr 1fr}
+ .foHero h2{font-size:26px}
+ .foTabs{gap:5px}
+ .foTabs button{flex:1;padding:8px 5px;font-size:12px;white-space:nowrap}
+ .foTeams{display:block}
+ .foTeam{padding:7px 6px}
+ .foRival,.foMine,.foBuilder{padding:13px}
+ .foRival h3{font-size:19px}
+ .foNeedBox{max-width:48%}
+ .foMyGrid{grid-template-columns:1fr}
+ .foPlan{grid-template-columns:1fr}
+ .foFaGrid{grid-template-columns:1fr}
+ .foFaCard>small{min-height:0}
+ .foOfferLines{grid-template-columns:1fr}
+ .foInbox>.split{display:block}
+ .foInboxBtns{margin-top:8px}
+ .foLog{display:block}
+ .foLog>small{margin-top:3px}
+ .foHeroStats b{font-size:15px}
+ .foPlayer{min-height:48px}
+ .foPName b{font-size:13px}
+ .tabs{justify-content:space-between;gap:2px}
+ .tabs button{font-size:11px;padding:7px 1px;min-width:0}
+ .tabs .fullTab{display:none}
+ .tabs .shortTab{display:inline}
+}
+@media(max-width:390px){
+ .foHeroActions{grid-template-columns:1fr}
+ .foTabs button{font-size:11px}
+}

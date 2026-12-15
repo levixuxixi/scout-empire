@@ -1,0 +1,142 @@
+body{--lime:#ff9756;--muted:#adbace;--line:#324056;background:#101827;color:#f5f3ef;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+input,textarea,[contenteditable],.selectable{user-select:text;-webkit-user-select:text}
+img,svg,canvas{-webkit-user-drag:none}
+button,a,summary,select{touch-action:manipulation}
+header,footer{background:#121e30;border-color:#324056}
+body button{background:#243248;border-color:#35455e;border-radius:10px}
+body .primary{background:#ff9351;color:#21160f;border:0}
+body .primary:hover{background:#ffaf76}
+body button:disabled{opacity:.57;cursor:default}
+body :is(.panel,.tile,.packItem,.pickCard,.dynCard,.market,.drills button,.bio,.question,.dynSlot,.offer,.storyBox,.window,.statusStrip,.practiceRow button,dialog){background:#19263a;border-color:#334159}
+body :is(.war,.packIntro,.versus){background:linear-gradient(118deg,#243857,#1e2b40 65%,#3b3036);border:1px solid #42516a}
+body .tag,body .positive,body .tabs button.on{color:#ffad72}
+body .negative{color:#ff8181}
+body :is(.notice,.sum,.scoreline,.entry,.stat,.playerbtn,.forecast){background-color:#142033;border-color:#35455e}
+body :is(select,input,textarea){background:#101c2d;color:#fff;border:1px solid #40516c}
+body button.selected,body .seasonTabs button.selected{background:#ff9859;color:#20130c;border-color:#ff9859}
+body .tabs button.on{border-bottom-color:#ff9859}
+body .lobby .hero{background:linear-gradient(110deg,#352222,#34251c)}
+body .brand svg{filter:hue-rotate(-59deg)}
+body .lobbyTiles button:nth-child(2){--accent:#8fcaff!important}
+body .lobby .profile svg{max-width:70px}
+body .switch20{display:flex;gap:6px;flex-wrap:wrap;background:#142033;border:1px solid #324056;border-radius:14px;padding:6px;margin:16px 0}
+.switch20 button{flex:1 1 auto;background:transparent;border-color:transparent;color:#c9d3e4;min-height:43px;padding:9px 12px;white-space:nowrap}
+body .urgent20{width:100%;background:#46303a;border-color:#99574f;color:#ffc0a5;margin:0 0 14px}
+.modernDyn .panel,.season>.panel{margin-top:16px}
+.pair20{display:grid;grid-template-columns:1fr 110px 1fr;align-items:center;text-align:center;gap:12px;padding:7px 0}
+.head20{margin-top:12px;color:#b7c5d6}
+.slot20{display:flex;align-items:center;text-align:left;gap:15px;width:100%;min-width:0;min-height:99px;background:#142034;padding:12px}
+.slot20>span:last-child{min-width:0;overflow-wrap:anywhere}
+.slot20 small,.scouts20 small,.box20 small,.slot20 b{display:block;margin:3px 0}
+.slot20>strong{color:#ff9859;font-size:28px}
+.slot20 .kitMini,.slot20>.pic{display:grid;place-items:center;flex:0 0 66px;width:66px;height:68px;border-radius:12px}
+.slot20 .kitMini b{font-size:24px}
+.slot20 .kitMini.withFace{background:linear-gradient(150deg,#3c526a,#253447)}
+.pair20 label{font-weight:900;color:#ffad72}
+.pair20 select,.plans20 select{display:block;width:100%;margin-top:6px;min-height:40px;padding:6px;border-radius:8px;text-align:center}
+.plans20{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.box20{overflow:auto;max-width:100%;margin:16px 0 24px}
+.box20 table{border-collapse:collapse;width:100%;white-space:nowrap;min-width:760px;font-variant-numeric:tabular-nums}
+.box20 th,.box20 td{padding:9px 11px;text-align:right;border-bottom:1px solid var(--line)}
+.box20 th{color:var(--muted)}
+.box20 :is(td,th):first-child{position:sticky;left:0;text-align:left;background:#19263a;box-shadow:3px 0 #304057}
+#modal:has(.box20){width:min(980px,96vw);max-width:none}
+#dynResult{min-width:0}
+.scouts20{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:18px 0}
+.scouts20 button{background:#122035;text-align:left;padding:14px;overflow:hidden}
+.scouts20 strong{color:#ffab71;font:italic bold 24px Arial}
+.scouts20 .rival20{height:140px;margin-bottom:10px}
+.rival20 .kitFace{position:absolute;bottom:0;height:100%}
+.rival20.withFace .kitShirt{display:none}
+.scouts20 button b{font-size:16px}
+.season summary{cursor:pointer;padding:10px 0;color:#ffab71}
+#modal .slot20{margin:8px 0}
+body .winGrid button.win{background:#244d6c;color:#bcdeff;border:1px solid #568bb2}
+body .winGrid button.loss{background:#512c25;color:#ffb895}
+@media(prefers-reduced-motion:no-preference){
+.reveal20{perspective:1300px}
+.reveal20 .pickCard{position:relative;animation:flip20 .64s cubic-bezier(.2,.84,.21,1) var(--delay) both}
+.reveal20 .pickCard:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,#fff6 50%,transparent 65%);animation:shine20 .88s ease var(--delay) both;pointer-events:none}
+@keyframes flip20{0%{opacity:0;transform:translateY(34px) rotateY(-86deg) scale(.9)}65%{opacity:1;transform:translateY(-6px) rotateY(5deg)}100%{transform:none}}
+@keyframes shine20{0%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+}
+@media(max-width:980px){.scouts20{grid-template-columns:repeat(3,1fr)}.slot20{gap:9px}.slot20 .kitMini{flex-basis:48px;height:53px}.plans20{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){
+.pair20{grid-template-columns:minmax(0,1fr) 74px minmax(0,1fr);gap:5px}
+.slot20{padding:8px;font-size:13px;flex-direction:column;gap:4px;text-align:center;align-self:stretch;justify-content:center}
+.slot20 .kitMini,.slot20>.pic{width:48px;flex:0 0 48px;height:48px}
+.slot20 small,.scouts20 small,.box20 small{font-size:11px}
+.pair20 select{font-size:12px;padding:2px}
+.scouts20{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.scouts20 button{padding:8px}
+.scouts20 .rival20{height:95px}
+.scouts20 button b{font-size:13px}
+.switch20 button,body .seasonTabs button{padding:7px 6px;font-size:12px;min-height:42px}
+body .seasonTabs{display:flex;flex-wrap:wrap}
+body .seasonTabs button{flex:1 1 auto;white-space:nowrap}
+body .modernDyn .panel,body .season>.panel{padding:12px;min-width:0}
+.modernDyn .split{flex-wrap:wrap}
+.box20 td:first-child{white-space:normal;min-width:105px;max-width:120px;font-size:13px}
+body #modal .slot20{flex-direction:row;text-align:left}
+body .modernDyn .actions{flex-wrap:wrap}
+body .tabs button{font-size:12px}
+body .warinfo{flex-wrap:wrap}
+body .tabs{max-width:100%}
+body .lobby .hero h2{font-size:35px}
+}
+
+
+body .season button.selected,body .arena button.selected,body .switch20 button.selected{background:#ff9859;color:#211608;border-color:#ff9859}
+body .season .war,body .modernDyn .war{background:linear-gradient(114deg,#263c5a,#1f2c44 66%,#443136)}
+#dynResult .actions{margin-bottom:20px}
+body .kitMini .kitShirt{display:none}
+body .slot20 .kitMini:not(.withFace) .kitShirt,body .dynCard .kitMini:not(.withFace) .kitShirt{display:block;width:95%;height:94%}
+body :is(.slot20,.dynCard) .kitMini:not(.withFace){background:#213451;border:0}
+body :is(.slot20,.dynCard) .kitMini:not(.withFace) b{display:none}
+body .packIntro,body .war{color:#faf7f2}
+body .modernDyn .panel h3{margin:12px 0}
+body .season .statusStrip{background:#253852}
+body .pickCard{overflow:hidden}
+body .winGrid button.win{background:#234c6a}
+
+body button[aria-pressed=true],body .posButtons button[aria-pressed=true],body .labModes button[aria-pressed=true],body .labScenario button[aria-pressed=true]{background:#503324;color:#ffbf91;border-color:#e69260}
+body .season .winGrid button.win,body #dynResult .winGrid button.win{background:#234f78;color:#e5f2ff}
+#toast{pointer-events:none}
+@media(max-width:600px){
+body .season .scoreline{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:8px}
+body .season .scoreline>div{padding:3px;border:0;text-align:center}
+body .season .scoreline small{font-size:10px;white-space:nowrap}
+body .season .scoreline b{font-size:13px}
+.season .switch20{gap:3px;padding:4px;margin:10px 0}
+body .season .war{padding:14px}
+.season .scouts20{grid-template-columns:1fr;margin:12px 0}
+.season .scouts20 button{display:grid;grid-template-columns:76px 1fr 44px;align-items:center;gap:2px;padding:8px}
+.season .scouts20 .rival20{grid-column:1;grid-row:1/4;height:77px;margin:0;width:74px}
+.season .scouts20 .split{grid-column:3;grid-row:1/4;flex-direction:column;gap:2px}
+.season .scouts20 button>b,.season .scouts20 button>small{grid-column:2;margin:0 0 0 5px}
+.season .scouts20 .kitFace{width:102px;height:auto}
+.season .scouts20 .kitYear{display:none}
+}
+
+.progress21{margin-top:14px;padding:20px;border:1px solid #4b5973;border-radius:16px;background:linear-gradient(125deg,#263e61,#182539)}
+.progress21 .split{flex-wrap:wrap;gap:8px}
+.progress21 .split span,.segments21 summary span{color:#ffb27a}
+.track21{display:grid;grid-template-columns:20fr 21fr 21fr 20fr;gap:5px;margin:18px 0 12px}
+.track21 i{border-top:5px solid #495b78;text-align:right;color:#a0b3c9;font-style:normal;font-size:13px;padding-top:4px}
+.track21 .done{border-color:#ff9756;color:white}
+.progress21 .actions{margin:8px 0;flex-wrap:wrap}
+.segments21 details{margin:10px 0;background:#142137;border-radius:10px;padding:0 12px;min-width:0}
+.segments21 summary{cursor:pointer;padding:14px 0;font-weight:700}
+.segments21 .box20{margin:0;padding-bottom:12px}
+@media(max-width:620px){.progress21{padding:13px}.progress21 button{font-size:13px;padding:10px}.segments21 summary span{display:block;margin-left:16px}.box20 table{min-width:895px}}
+
+.review21{background:#131f31!important;padding:16px!important;margin-bottom:18px}
+.review21 p{margin:8px 0 14px}
+.review21 p b{color:#ffb477}
+.review21 .actions{align-items:center;margin:14px 0 8px!important}
+.bar21{display:grid;grid-template-columns:36px minmax(0,1fr) 40px;align-items:center;gap:10px;padding:4px 0;font:14px Arial;color:#d2e4ff}
+.bar21 div,.bar21 i{display:block;height:8px;border-radius:3px;background:#283a51}
+.bar21 b{text-align:right}
+#modal button.slot20.primary small{color:#42271d}
+#dynResult .secondary21{margin-top:0}
+@media(max-width:560px){.progress21 .actions button{font-size:12px;padding:9px 8px;min-height:42px}.review21 .actions{gap:6px}}

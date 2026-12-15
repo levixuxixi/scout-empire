@@ -1,0 +1,122 @@
+/* Collectible packs */
+.tabs button{position:relative;white-space:nowrap}
+.packDot{position:absolute;right:-6px;top:28%;width:6px;height:6px;border-radius:50%;background:#c7fa6c;box-shadow:0 0 7px #ccff6655}
+.packBanner,.packIntro,.prizeNotice{display:flex;align-items:center;gap:18px;background:linear-gradient(110deg,#1f2c30,#192024 50%,#222632);border:1px solid #39434a;padding:16px 24px;border-radius:15px;margin:18px 0}
+.packBanner{overflow:hidden}
+.packBanner b,.packBanner small{display:block}
+.packBanner b{font-size:18px}
+.packBanner button,.packIntro>button,.packIntro .actions{margin:0 0 0 auto;flex:none}
+.packBanner .primary{white-space:nowrap}
+.foilFan{position:relative;width:105px;height:52px;flex:none}
+.foilFan>div{width:48px;height:70px;position:absolute;left:calc(28px + 24px * var(--n));top:-5px;transform:rotate(calc(var(--n)*18deg));background:linear-gradient(36deg,#12131a 32%,var(--ink) 160%);color:var(--ink);border:1px solid;border-block-width:5px;display:grid;align-items:center;box-shadow:0 5px 15px #090a0b90}
+.foilFan>div:nth-child(2){z-index:1}
+.basketSeal{width:100%;display:block}
+.packsPage h2,.packsPage h3{margin:0}
+.packIntro{padding:23px 26px;background:linear-gradient(125deg,#20272c,#16191c 63%,#2a3322)}
+.packIntro h2{font-size:27px;margin:5px 0}
+.packShelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.packItem{display:flex;flex-direction:column;align-items:stretch;text-align:center;padding:14px;background:linear-gradient(150deg,#21252a,#15181b);border:1px solid #33383e;border-radius:16px}
+.packItem.ready{border-color:var(--ink);box-shadow:inset 0 0 38px #baff620b}
+.packCount{font-size:12px;font-weight:bold;color:var(--muted);margin:0 auto 12px}
+.ready .packCount,.packItem h3,.packCap{color:var(--ink)}
+.foil{position:relative;isolation:isolate;width:min(88%,161px);aspect-ratio: .72;margin:auto;display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;background:linear-gradient(135deg,#11191e 20%,transparent 130%),var(--ink);color:var(--ink);overflow:hidden;box-shadow:0 12px 20px #07090bcc,0 0 0 1px #ffffff14;container-type:inline-size;transition:transform .2s}
+.packItem:hover .foil{transform:translateY(-4px) rotate(-2deg)}
+.foil:before,.foil:after{content:'';height:6%;display:block;background:repeating-linear-gradient(90deg,#11161e99 0 1px,transparent 1px 3px,#fff5 3px 4px),linear-gradient(#fff4,transparent 62%,#0006),var(--ink)}
+.foilMark,.foilRating{display:flex;align-items:center;justify-content:space-between;padding:0 8%;font-size:8cqw;font-weight:900;letter-spacing:.05em}
+.foilMark i{font:italic 900 11cqw Arial}
+.foilRating{justify-content:center;color:white;font:italic 900 14cqw Arial;letter-spacing:0}
+.foilCenter{height:55%;display:grid;place-items:center;position:relative;isolation:isolate}
+.foilCenter:before{content:'';position:absolute;inset:-70% -3%;background:repeating-linear-gradient(122deg,#ffffff0d 0 1px,transparent 1px 5px),linear-gradient(115deg,transparent 27%,#ffffff18 31%,transparent 40% 58%,#ffffff12 69%,transparent 72%);z-index:-1}
+.foilCenter .basketSeal{position:absolute;width:74%;opacity:.82}
+.foilCenter b{position:relative;color:#0d1419;background:var(--ink);font-size:20cqw;line-height:1.4;font-weight:950;letter-spacing:.05em;transform:rotate(-10deg) skew(-10deg);padding:0 10%;box-shadow:5px 5px #0d1119}
+.packItem h3{font-size:18px;margin:20px 0 2px}
+.packItem>small{font-size:12px;min-height:30px;margin-bottom:6px}
+.packItem>button{padding:9px 4px;font-size:14px}
+.packItem .openPack,.pickActions .takeCard{background:var(--ink);color:#10151a;border-color:transparent}
+.packItem .packPool{font-size:12px;color:#c1ced6;margin:6px auto 0;padding:4px 0;font-weight:400}
+.packProgress,.packHistory{margin-top:16px}
+.goalGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:18px 0}
+.goalTrack{background:#34393c;height:6px;border-radius:5px;overflow:hidden;margin-top:10px}
+.goalTrack i{display:block;height:100%;background:var(--ink)}
+.packHistory .link{color:#d5e6f4}
+.packCap{font-weight:700}
+.focusGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0;border:none;gap:10px}
+.focusGrid legend{font-weight:700;margin-bottom:10px}
+.focusGrid label{display:block;position:relative;margin:0;cursor:pointer}
+.focusGrid input{position:absolute;opacity:0;width:1px;height:1px}
+.focusGrid span{border:1px solid #42474b;background:#23272b;padding:10px;border-radius:10px;display:block;height:100%;font-weight:bold}
+.focusGrid small,.poolEntry small{display:block;font-weight:400;margin-top:2px}
+.focusGrid input:checked+span{border-color:var(--lime);background:#2e3920;color:var(--lime)}
+.focusGrid input:focus-visible+span{outline:2px solid white}
+.rip{width:100%}
+.poolFilters{display:flex;gap:10px;margin-bottom:10px}
+.poolFilters input{margin:0;min-width:0}
+.poolFilters select{background:#1b2024;border:1px solid #555;color:white;padding:0 8px;border-radius:8px}
+#packRows{max-height:50vh;overflow-y:auto}
+.poolEntry{display:grid;grid-template-columns:32px 1fr 60px;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+.poolEntry>b{font:900 20px Arial}
+.pickGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pickCard{border-radius:17px;overflow:hidden;background:#191e22;border:1px solid #444e56;display:flex;flex-direction:column;animation:packArrival .38s var(--delay) both}
+@keyframes packArrival{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.locker{position:relative;isolation:isolate;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;height:clamp(180px,17vw,225px);background:linear-gradient(125deg,#0f161d 8%,#151b20a8 72%,#141b21),var(--ink);border-bottom:3px solid var(--ink)}
+.locker:before{content:'';position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(130deg,transparent 0 20px,#ffffff0c 20px 22px),linear-gradient(124deg,transparent 20%,#ffffff12 20% 43%,transparent 43%)}
+.locker b,.locker span{color:var(--ink);position:absolute;top:12px;font:italic 900 23px Arial;right:16px;text-shadow:1px 2px 4px #101218}
+.locker b{left:16px;right:auto;font-size:46px;text-align:center}
+.locker b small{display:block;letter-spacing:.15em;color:#fff}
+.fallbackKit{height:73%;color:var(--ink);margin-bottom:12px;max-width:70%}
+.locker img{position:absolute;max-width:90%;height:94%;object-fit:contain;object-position:center bottom}
+.pickBody{padding:21px;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.pickBody h2{margin:2px 0;font-size:clamp(19px,2vw,26px)}
+.cardRole{color:var(--ink);font-size:14px}
+.pickStats{width:100%;display:grid;grid-template-columns:repeat(3,1fr);margin:17px 0;background:#101419;border-radius:9px;text-align:center;padding:13px 0}
+.pickStats b{font:700 21px Arial;display:block}
+.currentSlot{margin-top:auto}
+.pickActions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;width:100%}
+.prizeNotice{color:#bfd2d8;flex-wrap:wrap;gap:4px 12px}
+.prizeNotice b{color:var(--lime)}
+@media(max-width:1030px){
+ .packShelf{gap:8px}.packItem{padding:10px}.packItem>small{min-height:38px}
+ .pickBody{padding:14px}.pickGrid{gap:10px}.pickActions button{font-size:13px}.takeCard{padding:9px}
+ nav .tabs{gap:13px;margin-left:0}
+}
+@media(max-width:820px){
+ .packShelf{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .goalGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .packIntro{flex-wrap:wrap}.packIntro .actions,.packIntro>button{margin:0}
+ .pickGrid{grid-template-columns:1fr}
+ .pickCard{display:grid;grid-template-columns:34% minmax(0,1fr)}
+ .locker{height:100%;border:0;align-items:center;border-right:2px solid var(--ink)}
+ .locker b,.locker span{font-size:17px;top:10px;right:9px}
+ .locker b{left:10px;right:auto;font-size:26px;display:flex;align-items:baseline;gap:4px}
+ .locker img,.fallbackKit{width:100%;max-width:100%;height:auto;bottom:10%;margin:25px 0 0}
+ .pickStats{margin:8px 0;padding:7px 0}.pickActions{margin-top:8px}
+}
+@media(max-width:620px){
+ nav .tabs{gap:1px;height:43px;overflow-x:auto}
+ nav .tabs button{font-size:clamp(11px,3.05vw,13px)}
+ .packDot{top:4px;right:45%}
+ .packBanner{gap:9px;padding:14px}.foilFan{display:none}
+ .packBanner b{font-size:15px}.packBanner small{font-size:11px}.packBanner button{font-size:12px;padding:9px}
+ .packShelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .packIntro{gap:10px;padding:14px}.packIntro h2{font-size:21px}.packIntro small{font-size:12px}
+ .packIntro .actions{margin:0}.packIntro .actions button{font-size:13px;padding:8px}
+ .packHistory .split{flex-wrap:wrap}.packProgress h3{font-size:16px}
+ .pickBody h2{font-size:17px}.pickBody{padding:10px}
+ .pickStats b{font-size:17px}.pickBody small,.pickStats small{font-size:11px}
+ .pickCard{grid-template-columns:31% minmax(0,1fr)}.pickActions button{font-size:12px}
+ .locker b{font-size:22px;left:5px}.locker span{right:5px;font-size:13px;top:14px}.locker b small{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.pickCard{animation:none}.packItem:hover .foil{transform:none}}
+
+.packItem small.packPool{min-height:0;display:block}
+.fitTrial{border:1px solid var(--line);padding:10px 14px;border-radius:12px;background:#13171a;margin:0 0 12px}
+.fitTrial>div{display:grid;grid-template-columns:1.3fr 1fr 1fr;align-items:center;gap:8px;text-align:right;font-size:14px;padding:6px 0}
+.fitTrial>div>:first-child{text-align:left}
+.fitTrial>div+div{border-top:1px solid #282d30}
+.fitTrial .changed{color:#94d7ff}
+#toast{pointer-events:none}
+@media(max-width:620px){
+ #toast{min-width:min(275px,92vw);text-align:center;font-size:13px;padding:9px 12px}
+ .fitTrial{padding:8px 11px}
+ .fitTrial>div{font-size:13px}
+}

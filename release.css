@@ -1,0 +1,85 @@
+.lobby .hero{min-height:305px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.lobby .hero p{text-shadow:0 2px 5px #000;margin:0 0 20px}
+.lobby .hero .primary{position:relative;z-index:2}
+.lobbyTiles .tile{padding:22px 25px}
+.lobbyTiles .tile h2{margin:10px 0 3px}
+.extras{margin:28px 0 12px}
+.extras h2{font-size:19px}
+.drills{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.drills button{text-align:left;padding:16px;background:#191c1e}
+.drills small,.linePeek small,.linePeek b{display:block;margin-top:6px;font-weight:400}
+.drills button:hover,.rankRow:hover{border-color:var(--lime)}
+.stack summary{cursor:pointer;color:var(--lime)}
+.stack details button{margin:10px 5px 0 0}
+.packItem .shop{margin:10px 0 0;width:100%;background:#15181b;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 45%,transparent)}
+.ranking{margin-top:18px}
+.rankRow{display:grid;grid-template-columns:74px 1fr auto 120px;align-items:center;gap:12px;text-align:left;margin-top:8px;width:100%;font-size:17px;padding:20px}
+.rankRow i{font:italic 900 24px Arial;color:var(--lime)}
+.rankRow span{font-size:14px;color:var(--muted);text-align:right}
+.rankRow b{overflow-wrap:anywhere}
+.rankAva{width:34px;height:34px;border-radius:50%;object-fit:cover;vertical-align:-9px;margin-right:10px;background:#222;border:1px solid var(--line)}
+#modal:has(.linePeek){width:min(1060px,96vw);max-width:none}
+.linePeek{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.linePeek>div{padding:12px;background:#101315;border:1px solid var(--line);border-radius:14px}
+.linePeek b{font-weight:700;margin:14px auto 4px}
+.linePeek .kitVisual{height:112px;margin-top:14px}
+.linePeek .kitFace{position:absolute;bottom:0;height:100%}
+.linePeek .withFace .kitShirt{display:none}
+@media(max-width:1050px){.drills{grid-template-columns:repeat(3,1fr)}.tabs{gap:10px}.tabs button{font-size:13px}}
+@media(max-width:820px){.lobbyTiles .tile{padding:16px}.lobbyTiles .tile svg{float:left;margin:9px 16px 0 0}.lobbyTiles .tile h2{margin:0}.linePeek{grid-template-columns:repeat(2,1fr)}.rankRow{grid-template-columns:40px 1fr auto;font-size:14px;padding:12px}.rankRow span{grid-column:2/4}.drills{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:530px){.lobby .hero{min-height:256px}.lobby .hero canvas{opacity:.65}.lobby .hero p{font-size:13px}.ranking .notice{flex-wrap:wrap}.tabs{gap:2px}.tabs button{font-size:12px}.extras .link{font-size:12px}.linePeek>div{padding:8px}}
+
+.giftLead{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 10px}
+.giftRow{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0;border-top:1px solid var(--line)}
+.giftRow h3{margin:0 0 6px;font-size:18px}
+.giftRow p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.giftSide{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.giftDone{color:var(--lime);font-weight:700;font-size:14px;white-space:nowrap}
+.giftPending{color:var(--muted);font-weight:700;font-size:14px;white-space:nowrap}
+.giftHint{color:var(--muted);font-size:13px;margin:16px 0 0}
+@media(max-width:530px){.giftRow{flex-direction:column;align-items:flex-start;gap:10px}.giftSide{width:100%}.giftSide .primary,.giftSide .link{width:100%}}
+.versus{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:linear-gradient(125deg,#192725,#15191e)}
+.versus h2{margin:6px 0}.versus .actions{margin:0}
+#clubCode{display:block;min-height:115px;width:100%;color:#c3ff65;background:#101415;font:15px/1.5 monospace;border:1px solid #48545a;border-radius:12px;padding:12px;resize:vertical;margin:14px 0;overflow-wrap:anywhere}
+.seriesScore,.friendlyGame>div{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;overflow-wrap:anywhere}
+.seriesScore{background:linear-gradient(110deg,#29391f,#191c23 55%,#35251d);padding:16px;margin-top:15px;border-radius:13px}
+.seriesScore small{display:block}.seriesScore b{color:var(--lime);font:italic 900 40px Arial}
+.seriesScore span:last-child,.friendlyGame span:last-child{text-align:right}
+.seriesPlan{display:flex;gap:12px;margin-bottom:10px}.seriesPlan label{flex:1;min-width:0}.seriesPlan select{display:block;background:#111517;color:white;border:1px solid #485153;border-radius:9px;padding:9px;width:100%;margin-top:6px}
+.friendlyGame{padding:10px 0;border-bottom:1px solid #343a3e}.friendlyGame summary{cursor:pointer;padding:4px}.friendlyGame div{font-size:13px;margin-top:7px}.friendlyGame b{font-variant-numeric:tabular-nums}
+@media(max-width:540px){.seriesScore{padding:10px}.seriesScore b{font-size:28px}.friendlyGame div{font-size:12px;gap:5px}.versus button{padding:10px}.ranking .notice{gap:8px}}
+
+
+.practiceRow{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.practiceRow button{text-align:left;padding:13px 17px;background:linear-gradient(110deg,#ffffff0d,#141919)}
+.practiceRow b{display:block;margin:6px 0;font-size:18px}.practiceRow button:hover{border-color:var(--lime)}
+.practiceRow button small:first-child{color:var(--lime)}
+@media(max-width:600px){.practiceRow{grid-template-columns:1fr}.practiceRow button{display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:10px}.practiceRow button small:first-child{display:none}.practiceRow b{font-size:15px;margin:0 auto 0 0}}
+.scout{margin:14px 0;padding:12px 14px;background:linear-gradient(120deg,#17211c,#15191e 65%);border:1px solid #3c4b42;border-radius:12px}
+.scout .split{align-items:center}.scout small{color:var(--muted)}
+.scoutBlock{margin:10px 0}.scoutBlock b{display:block;color:var(--lime);font-size:13px;margin-bottom:5px}
+.scoutBlock ul{margin:0;padding-left:20px;color:#d8dfdf;font-size:13px;line-height:1.65}
+.scoutBlock li{margin:4px 0}
+.refs{margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px}
+.refs a{overflow-wrap:anywhere}
+/* v0.23 动态报告、调查与复盘 */
+.scout23{margin-top:8px;overflow-wrap:anywhere}
+.scout23 .quality{margin:0 0 7px;color:var(--lime);font-size:12px;font-weight:700}
+.reportRows{display:grid;gap:5px;margin:0 0 9px}
+.reportRow{display:grid;grid-template-columns:68px minmax(0,1fr);gap:8px;margin:0;padding:7px 9px;background:#111617;border:1px solid #2d383a;border-radius:9px;font-size:13px;line-height:1.45}
+.reportRow b{color:#dfe8de;font-size:12px}.reportRow.risk{border-color:#573b33}.reportRow.risk b{color:#ffb08a}.reportRow.pro b{color:var(--lime)}
+.clueGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;margin-top:6px;font-size:12px;line-height:1.5}
+.clueGrid span{min-width:0}.clueGrid b{display:block;color:#9fb3a1;font-size:11px;font-weight:400}
+.scout23 .intel{margin-top:8px}.scout23 .finding{margin:6px 0;padding:7px 9px;background:#0e1517;border-left:2px solid var(--lime);font-size:13px}.scout23 .finding b{display:block;color:var(--lime);font-size:11px;margin-bottom:3px}
+.dealReview{margin:9px 0;padding:9px 11px;border:1px solid #3c4b42;border-radius:10px;background:#121b15;font-size:13px}.dealReview b{display:block;color:var(--lime);margin-bottom:3px}
+.reviewKPI{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.reviewKPI>div{padding:13px;border:1px solid var(--line);border-radius:12px;background:#151a1d;min-width:0}.reviewKPI b{display:block;font:italic 900 25px Arial;color:var(--lime);overflow-wrap:anywhere}.reviewKPI small{display:block;margin-top:3px;color:var(--muted);font-size:12px}
+.reviewTop{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.reviewTop h3,.reviewPage h3{margin-top:0}
+.reviewLine{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:9px 0;border:0;border-top:1px solid #303a3d;background:none;color:inherit;text-align:left;width:100%;font-size:13px;cursor:pointer}.reviewLine span{min-width:0;overflow-wrap:anywhere}.reviewLine b{font-variant-numeric:tabular-nums}.reviewLine small{color:var(--muted);font-size:12px}.reviewLine em{display:block;margin-top:2px;color:var(--muted);font-size:11px;font-style:normal}
+.reviewPage .panel{margin-top:10px}
+@media(max-width:760px){.reviewKPI{grid-template-columns:repeat(2,minmax(0,1fr))}.reviewTop{grid-template-columns:1fr}.reviewLine{grid-template-columns:minmax(0,1fr) auto}.reviewLine small{grid-column:1/3}}
+@media(max-width:480px){.reportRow{grid-template-columns:1fr;gap:2px}.clueGrid{grid-template-columns:1fr}.reviewKPI b{font-size:20px}.reviewPage .war{display:block}.reviewPage .war .next{width:100%;margin-top:10px}}
+
+
+/* v0.23 touch nav: keep all eight tabs reachable without shrinking tap targets. */
+@media(max-width:520px){header nav button{min-width:40px;min-height:40px;padding:4px 2px}header nav{gap:3px}}

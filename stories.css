@@ -1,0 +1,85 @@
+.hero .storyDemo{background:#27314a;color:#d1e3ff;border-color:#748fbe}
+.hero .storyDemo:hover{background:#334366}
+.hero .trialLinks{display:grid;grid-template-columns:1fr 1fr;max-width:100%}
+.roomDemo{max-width:960px;margin:auto}
+.roomTitle{margin:14px 0 6px}
+.roomTitle h1{margin:0;font-size:28px}
+.storyBox,.roomScore{margin:18px 0;border-radius:18px;padding:22px 26px;background:radial-gradient(ellipse at 0 0,#243651,transparent 65%),#161a20;border:1px solid #44597b}
+.storyHead{display:flex;align-items:center;gap:24px}
+.storyHead h2,.roomScore h2{margin:7px 0;font-weight:900;font-size:28px}
+.storyHead .tag{color:#b5d6ff}
+.storyHead p{font-size:15px;line-height:1.6;color:#d3dce7;margin:8px 0}
+.storyPlayer{flex:0 0 210px;background:#121920;border:1px solid #ffffff18;border-radius:13px;overflow:hidden}
+.eventArt .kitYear{font-size:72px}
+.storyHead small{color:#adbdcf}
+.storyHead strong{margin-right:6px}
+.decisionGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:18px 0 8px}
+.decisionGrid .choiceCard{background:#242c36;border-color:#445268;text-align:left;display:flex;flex-direction:column;padding:16px 18px;gap:8px;line-height:1.55}
+.choiceCard b{font-size:17px}
+.choiceCard span{font-size:14px;color:#c3cddd;font-weight:400}
+.choiceCard strong{color:var(--lime);font-size:14px;margin-top:auto}
+.choiceCard:enabled:hover,.choiceCard:focus-visible{background:#2c3e2d;border-color:var(--lime)}
+.choiceCard:disabled strong{color:#f4ad8b}
+.storyBox>.split small{font-size:13px}
+.storyFlash,.decisionDone,.trainingLine{margin:14px 0;padding:14px 18px;border-radius:10px;border-left:3px solid #a3cafa;background:#1a2534;font-size:14px;color:#d2e6ff;line-height:1.7}
+.decisionDone,.trainingLine{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.decisionDone{border-color:var(--lime);background:#1b2a20;color:var(--lime)}
+.decisionDone small{display:block;margin-top:3px;color:#cbdace}
+.decisionDone button{flex:none}
+.roomScore{background:linear-gradient(120deg,#18271b,#1b1d20);border-color:#48563c;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.roomScore .actions{flex-direction:column;margin:0;flex:none}
+.roomScore>div>strong{display:block;margin:6px 0}
+.roomLineup,.roomLog{margin:16px 0}
+.roomLineup h3,.roomLog h3{margin:0}
+.roomPair{display:grid;grid-template-columns:minmax(0,1fr) 90px minmax(0,1fr);gap:10px;margin-top:12px;align-items:center}
+.roomPair button{display:grid;gap:3px;grid-template-columns:1fr 1fr;align-items:center;padding:14px;text-align:left}
+.roomPair button small{font-weight:400;font-size:12px}
+.roomPair button b{grid-column:1;grid-row:2}
+.roomPair button small:nth-child(3){grid-column:2;grid-row:1;text-align:right}
+.roomPair button small:last-child{text-align:right}
+.roomPair button.subject{border-color:#b5d6ff;background:#253145}
+.roomPair label{font-size:12px;text-align:center;margin:0}
+.roomPair select{background:#101418;color:inherit;width:100%;padding:7px;border-radius:9px;margin-top:4px}
+.development{display:grid;gap:7px;padding:14px;margin:12px 0;background:#101416;border-radius:12px}
+.development strong{font-size:14px}
+.development small{line-height:1.6}
+.devSkills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.devSkills button{padding:9px}
+.devSkills [aria-pressed=true]{color:var(--lime);border-color:#8ebb59;background:#2d4020}
+.event.cold span{color:#95c7ff}
+.event.chance span,.event.mentor span{color:var(--lime)}
+@media(max-width:760px){
+ .storyBox,.roomScore,.roomLineup,.roomLog{padding:14px}
+ .storyHead{gap:13px}.storyHead h2{font-size:22px}
+ .storyPlayer{flex-basis:116px}
+ .storyHead .eventArt{height:120px}
+ .storyHead .eventArt img{display:none}
+ .storyHead .eventArt.withFace svg{width:100%;height:95%}
+ .storyHead p,.choiceCard span,.decisionDone,.trainingLine{font-size:13px}
+ .storyHead small,.storyHead .tag,.storyBox>.split small{font-size:11px;letter-spacing:0}
+ .roomTitle h1{font-size:22px}
+ .decisionGrid{gap:8px;margin-top:12px}
+ .decisionGrid .choiceCard{padding:12px;gap:4px}
+ .choiceCard b{font-size:15px}
+ .choiceCard strong{font-size:13px}
+ .storyBox .skipDecision{white-space:nowrap}
+ .roomScore,.trainingLine{display:block}
+ .trainingLine small{display:block}
+ .roomScore .actions{margin-top:14px;flex-direction:row}
+ .roomPair{grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);gap:6px}
+ .roomPair button{display:flex;flex-direction:column;align-items:start;padding:8px 6px;font-size:13px}
+ .roomPair button small{font-size:11px}
+ .roomPair select{padding:6px 3px}
+ .roomLineup h3{font-size:16px}
+}
+@media(max-width:500px){
+ .storyHead{display:block}
+ .storyPlayer{float:right;width:90px;margin:0 0 6px 8px}
+ .storyHead .eventArt{height:100px}
+ .storyHead p{clear:both;padding-top:6px}
+ .storyHead strong{display:block;font-size:14px}
+ .storyHead .tag{letter-spacing:0;font-size:10px}
+ .roomScore .actions button{font-size:13px;padding:9px 11px}
+ .hero .trialLinks{display:grid;grid-template-columns:auto auto;gap:6px}
+ .hero .trialLinks button{padding:9px 6px;font-size:12px}
+}

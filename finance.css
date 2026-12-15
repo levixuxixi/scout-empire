@@ -1,0 +1,103 @@
+.heroActions,.holdStrip,.termLine,.budgetSelect>div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hero .exitTrial,.exitGate{background:#ffbb79;color:#22190d;border-color:#ffce9d}
+.hero .exitTrial:hover,.exitGate:hover{background:#ffd2a6;color:#251c12}
+.holdStrip{border-radius:10px;padding:8px 16px;background:#1b2529;justify-content:space-between;font-size:14px;margin-top:12px}
+.holdStrip b,.holdControl b{color:var(--lime)}
+.holdControl{margin:15px 0 10px;padding:16px;background:#111416;border-radius:12px}
+.holdControl label{margin:0;font-size:15px;font-weight:700}
+.holdControl input[type=range]{width:100%;accent-color:var(--lime);margin:14px 0;padding:0;cursor:pointer}
+.budgetRows,.cashParts,.contractPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.budgetRows>div,.cashParts>div{border-left:2px solid #4b5757;padding:3px 12px;color:#cdd1d2;font-size:14px}
+.budgetRows b,.cashParts b{color:#fff;display:block;margin-top:6px;font-size:19px}
+.cashGate,.cashResult{padding:23px 26px;background:radial-gradient(ellipse at 5% 0,#463122,transparent 65%),#1a1c1e;border:1px solid #805838;border-radius:18px;margin:16px 0}
+.gateHead h2,.cashResult h2{font-size:clamp(22px,2.1vw,32px);margin:6px 0}
+.cashGate .tag,.cashResult .tag{color:#ffbf82}
+.cashParts{grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0 8px}
+.cashParts>div:last-child{border-color:#ffb570}
+.cashParts>div:last-child b{color:#ffbd80}
+.contractTitle{margin:12px 0 8px}
+.contractPair{margin-bottom:10px}
+.contractChoice{display:grid;gap:6px;align-content:start;text-align:left;padding:15px 17px;background:#23292c}
+.contractChoice span{color:#c3cacc;font-size:14px;font-weight:400;line-height:1.45}
+.contractChoice[aria-pressed=true],.budgetSelect [aria-pressed=true]{border-color:#94c662;color:var(--lime);background:#283624}
+.termLine{justify-content:space-between;margin:12px 0 6px;border-radius:10px;background:#2c3336;padding:12px 16px;font-size:14px}
+.termLine b{color:#faca94}
+.exitDemo{max-width:960px;margin:auto}
+.budgetSelect{margin-bottom:10px}
+.budgetSelect button{padding:9px 15px}
+.exitDemo .war{margin:16px 0;gap:12px}
+.exitDemo .war h2{font-size:23px;margin:7px 0}
+.winPath{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+.winPath span{display:grid;place-items:center;padding:5px 9px;background:#432b2b;border-radius:6px;font-size:13px;color:#ffa293}
+.winPath .win{color:var(--lime);background:#34482b}
+.proceed{gap:12px}
+.demoLog{margin-top:16px}
+.demoLog summary{cursor:pointer}
+@media(max-width:760px){
+ .heroActions{gap:6px}
+ .heroActions .primary b{margin-left:9px}
+ .heroActions button{font-size:14px;padding:12px}
+ .cashGate,.cashResult{padding:16px}
+ .gateHead,.proceed{align-items:start;gap:12px;flex-wrap:wrap}
+ .gateHead strong{font-size:14px}
+ .cashParts{gap:4px}
+ .cashParts>div,.budgetRows>div{padding:3px 7px;font-size:12px}
+ .cashParts b,.budgetRows b{font-size:15px;overflow-wrap:anywhere}
+ .cashGate small,.contractChoice span,.holdStrip{font-size:12px}
+ .contractChoice{padding:10px;font-size:14px}
+ .contractPair{gap:6px}
+ .budgetSelect>div{gap:4px}
+ .budgetSelect button{font-size:12px;padding:8px}
+ .budgetSelect .link{white-space:nowrap;padding-inline:0}
+ .exitDemo .war h2{font-size:19px}
+ .winPath{grid-template-columns:repeat(5,32px);margin-top:8px}
+ .termLine{font-size:12px}
+ .holdStrip{gap:2px;padding:6px 10px}
+ .holdStrip .link{font-size:12px}
+}
+@media(max-width:480px){
+ .gateHead .exitGate,.proceed button{width:100%}
+ .budgetSelect button{padding:8px 5px}
+ .cashParts>div{font-size:11px}
+ .gateHead h2{font-size:21px}
+ .hero .heroActions button{font-size:13px;padding:11px 10px}
+}
+
+.outlook{margin-top:14px;background:#121618;border-radius:12px;padding:14px 16px}
+.outlook summary{color:#b9d8fd;cursor:pointer;font-size:14px;line-height:1.55}
+.outlook summary span{font-size:12px;white-space:nowrap;color:#9baebc}
+.outlook[open] summary span{display:none}
+.swingChart{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0 10px}
+.swingChart>div{background:#23282a;padding:9px 7px;text-align:center;border-radius:8px}
+.swingChart b{display:block;margin-top:5px;font-size:14px;overflow-wrap:anywhere}
+.rivalRow{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;border-top:1px solid #ffffff18;margin-top:10px;padding-top:10px;font-size:13px}
+.rivalRow span{color:#bfc6c9}
+.rivalRow:last-of-type{margin-bottom:12px}
+@media(max-width:680px){
+ .outlook{padding:12px}
+ .outlook summary{font-size:13px}
+ .rivalRow{grid-template-columns:1fr 1fr;font-size:12px}
+ .rivalRow span:last-child{grid-column:1/-1}
+ .swingChart{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .budgetSelect{display:block}
+ .budgetSelect>div{display:grid;grid-template-columns:repeat(4,1fr)}
+ .budgetSelect .link{display:block;margin:4px 0 0 auto}
+}
+
+@media(max-width:480px){
+ .swingChart b{font-size:clamp(10px,3.1vw,13px);white-space:nowrap}
+ .swingChart>div{padding:9px 2px}
+ .swingChart{gap:4px}
+}
+.risk28{background:#10263e;border:1px solid #365170;border-left:4px solid #fba354;color:#f9ecd8;border-radius:5px;padding:15px;margin:14px 0;line-height:1.65;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.risk28 h3,.risk28 h4,.risk28 strong,.risk28 summary{color:#ffb679;margin:0 0 8px}
+.risk28 p{font-size:14px;margin:8px 0;color:#e6edf3}
+.risk28 small,.risk28 details{font-size:13px;color:#c4d4e6}
+.risk28 summary{cursor:pointer}
+.stats28,.next28{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:12px 0}
+.next28{grid-template-columns:repeat(5,minmax(0,1fr))}
+.stats28 div,.next28 div{background:#081a2e;padding:10px;color:#c8d5e3;font-size:14px}
+.risk28 .stats28 b,.next28 b,.next28 small{display:block}
+.risk28 .stats28 b{font-size:22px;color:#ffb36d}
+.next28 b{color:#ffe5bf}
+@media(max-width:680px){.risk28{padding:9px}.next28{grid-template-columns:repeat(2,minmax(0,1fr))}.stats28 div,.next28 div{padding:6px;font-size:12px}.risk28 .stats28 b{font-size:16px}.stats28 div{display:flex;flex-direction:column;justify-content:space-between}}
